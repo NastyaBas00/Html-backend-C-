@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма авто</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            margin: 50px auto;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        button {
+            padding: 10px;
+            width: 100%;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Введіть дані про авто</h2>
+
+    <form action="/car" method="POST">
+
+        <input type="text" name="power" placeholder="Потужність (power)">
+        
+        <input type="text" name="model" placeholder="Модель (model)">
+        
+        <input type="text" name="mark" placeholder="Марка (mark)">
+        
+        <input type="text" name="vin" placeholder="VIN">
+        
+        <input type="text" name="color" placeholder="Колір (color)">
+
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>
